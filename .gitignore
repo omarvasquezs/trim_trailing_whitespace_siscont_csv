@@ -1,0 +1,20 @@
+# Entorno virtual
+.venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Archivos de salida y debug
+*_limpio.csv
+out.txt
+err.txt
+error_log.txt
+
+# Datos reales (no versionar archivos con info de clientes)
+*.csv

@@ -1,0 +1,11 @@
+# Normalizar line endings a LF en el repo, checkout según OS
+* text=auto
+
+# Python siempre LF
+*.py text eol=lf
+
+# CSV: tratar como binario para no corromper encodings (latin-1, utf-8-sig)
+*.csv binary
+
+# Documentación
+*.md text eol=lf
